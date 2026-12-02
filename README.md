@@ -1,0 +1,10 @@
+# satiya.de
+
+Personal academic website. Plain HTML + CSS.
+
+## Files
+- `index.html` – all content
+- `style.css` – styling (auto light/dark mode)
+- `CNAME` – tells GitHub Pages to serve the site on `satiya.de`
+- `.nojekyll` – skip Jekyll processing
+- `photo.jpg` (square portrait, ~400×400) and `cv.pdf`
