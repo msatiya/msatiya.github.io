@@ -94,6 +94,7 @@ p { margin: 0 0 14px; }
 .pubs .title { font-weight: 600; line-height: 1.4; }
 .pubs .authors { font-size: 0.95rem; }
 .pubs .venue { font: 0.85rem/1.5 var(--sans); color: var(--muted); }
+.pubs .translation { font-size: 0.93rem; font-style: italic; color: var(--muted); }
 .note { font-size: 0.95rem; color: var(--muted); }
 
 .cv { list-style: none; padding: 0; margin: 0 0 18px; }
