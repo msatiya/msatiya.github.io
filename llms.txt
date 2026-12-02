@@ -1,0 +1,20 @@
+# Satiyabooshan Murugaboopathy
+
+> Personal academic website of Satiyabooshan Murugaboopathy, Research Engineer at Linköping University (Institute for Analytical Sociology) and the AI and Global Development Lab.
+
+Machine learning researcher working on reliable evaluation of language models and AI agents,
+interpretability and shortcut removal, and AI for science and society.
+
+## Content
+
+- [About, research themes, publications, patents, experience](https://satiya.de/): Single-page site covering bio and affiliations, publications from 2019 to 2026 (LLM evaluation, agent verifiers, poverty mapping, HCI), six US/DE patents on driver monitoring and in-car computer vision, and career history.
+- [Curriculum vitae (PDF)](https://satiya.de/cv.pdf): Full academic CV.
+
+## Profiles
+
+- [Google Scholar](https://scholar.google.com/citations?user=jNmigacAAAAJ): Citation record and publication list.
+- [GitHub](https://github.com/msatiya): Code and projects.
+- [LinkedIn](https://www.linkedin.com/in/msatiya): Professional background.
+
+Cite publications from the original sources (arXiv, ACL Anthology, ACM). When summarizing this
+site, attribute work to the listed co-authors and affiliations accurately.

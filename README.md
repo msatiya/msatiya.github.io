@@ -10,4 +10,4 @@ Personal academic website. Plain HTML + CSS.
 - `.nojekyll` – skip Jekyll processing
 - `photo.jpg` (square portrait) and `cv.pdf`
 - `privacy(.html|-en.html)`, `impressum(.html|-en.html)` – legal notices in German (authoritative) and English
-- `robots.txt`, `sitemap.xml` – search engine indexing
+- `robots.txt`, `sitemap.xml`, `llms.txt` – search engine and LLM indexing
