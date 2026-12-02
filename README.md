@@ -9,5 +9,5 @@ Personal academic website. Plain HTML + CSS.
 - `CNAME` – tells GitHub Pages to serve the site on `satiya.de`
 - `.nojekyll` – skip Jekyll processing
 - `photo.jpg` (square portrait) and `cv.pdf`
-- `privacy.html`, `impressum.html` – German legal notices (Datenschutz + Impressum)
+- `privacy(.html|-en.html)`, `impressum(.html|-en.html)` – legal notices in German (authoritative) and English
 - `robots.txt`, `sitemap.xml` – search engine indexing
