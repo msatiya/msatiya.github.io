@@ -8,4 +8,6 @@ Personal academic website. Plain HTML + CSS.
 - `fonts/` – self-hosted Source Serif 4 & Inter variable fonts (OFL, latin + latin-ext)
 - `CNAME` – tells GitHub Pages to serve the site on `satiya.de`
 - `.nojekyll` – skip Jekyll processing
-- `photo.jpg` (square portrait, ~400×400) and `cv.pdf`
+- `photo.jpg` (square portrait) and `cv.pdf`
+- `privacy.html`, `impressum.html` – German legal notices (Datenschutz + Impressum)
+- `robots.txt`, `sitemap.xml` – search engine indexing
